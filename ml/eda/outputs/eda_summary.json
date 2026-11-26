@@ -1,0 +1,65 @@
+{
+  "correlation_matrix": {
+    "coal_australia": {
+      "coal_australia": 1.0,
+      "coal_south_africa": 0.9545,
+      "iron_ore": 0.6126,
+      "crude_oil_brent": 0.6704,
+      "freight_proxy": 0.7451
+    },
+    "coal_south_africa": {
+      "coal_australia": 0.9545,
+      "coal_south_africa": 1.0,
+      "iron_ore": 0.7272,
+      "crude_oil_brent": 0.767,
+      "freight_proxy": 0.7565
+    },
+    "iron_ore": {
+      "coal_australia": 0.6126,
+      "coal_south_africa": 0.7272,
+      "iron_ore": 1.0,
+      "crude_oil_brent": 0.8667,
+      "freight_proxy": 0.6448
+    },
+    "crude_oil_brent": {
+      "coal_australia": 0.6704,
+      "coal_south_africa": 0.767,
+      "iron_ore": 0.8667,
+      "crude_oil_brent": 1.0,
+      "freight_proxy": 0.73
+    },
+    "freight_proxy": {
+      "coal_australia": 0.7451,
+      "coal_south_africa": 0.7565,
+      "iron_ore": 0.6448,
+      "crude_oil_brent": 0.73,
+      "freight_proxy": 1.0
+    }
+  },
+  "seasonality_10y": {
+    "coal_australia": {
+      "window_months": 120,
+      "seasonal_std": 7.8278,
+      "residual_std": 21.3766,
+      "seasonal_to_resid_var_ratio": 0.1341
+    },
+    "freight_proxy": {
+      "window_months": 120,
+      "seasonal_std": 5.486,
+      "residual_std": 12.0425,
+      "seasonal_to_resid_var_ratio": 0.2075
+    }
+  },
+  "notes": [
+    "USD/INR from FRED is deferred until FRED_API_KEY is configured.",
+    "Freight series is Freight Index Proxy (US Deep Sea Freight PPI), not BDI."
+  ],
+  "charts_generated": [
+    "coal_historical_prices.png",
+    "iron_ore_historical_prices.png",
+    "freight_proxy_trends.png",
+    "brent_crude_trends.png",
+    "correlation_heatmap.png",
+    "monthly_annual_trends.png"
+  ]
+}

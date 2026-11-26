@@ -1,0 +1,90 @@
+{
+  "master_file": "E:/Projects/GitHub/ExpoAI/data/processed/monthly_market_data.csv",
+  "total_aligned_months": 802,
+  "date_range": {
+    "start": "1960-01-01",
+    "end": "2026-10-01"
+  },
+  "series": {
+    "coal_australia": {
+      "processed_file": "E:/Projects/GitHub/ExpoAI/data/processed/coal_australia_monthly.csv",
+      "observations": 682,
+      "start_date": "1970-01-01",
+      "end_date": "2026-10-01",
+      "internal_monthly_gaps": 0,
+      "mean": 59.7664,
+      "std": 55.288,
+      "min": 7.8,
+      "max": 430.8,
+      "outliers_iqr": {
+        "count": 33,
+        "lower_bound": -38.4875,
+        "upper_bound": 142.6125
+      }
+    },
+    "coal_south_africa": {
+      "processed_file": "E:/Projects/GitHub/ExpoAI/data/processed/coal_south_africa_monthly.csv",
+      "observations": 514,
+      "start_date": "1984-01-01",
+      "end_date": "2026-10-01",
+      "internal_monthly_gaps": 0,
+      "mean": 61.9663,
+      "std": 43.224,
+      "min": 21.3,
+      "max": 302.0,
+      "outliers_iqr": {
+        "count": 12,
+        "lower_bound": -52.85,
+        "upper_bound": 170.75
+      }
+    },
+    "iron_ore": {
+      "processed_file": "E:/Projects/GitHub/ExpoAI/data/processed/iron_ore_monthly.csv",
+      "observations": 802,
+      "start_date": "1960-01-01",
+      "end_date": "2026-10-01",
+      "internal_monthly_gaps": 0,
+      "mean": 49.7259,
+      "std": 45.8893,
+      "min": 8.8,
+      "max": 214.4,
+      "outliers_iqr": {
+        "count": 43,
+        "lower_bound": -51.775,
+        "upper_bound": 143.625
+      }
+    },
+    "crude_oil_brent": {
+      "processed_file": "E:/Projects/GitHub/ExpoAI/data/processed/crude_oil_brent_monthly.csv",
+      "observations": 802,
+      "start_date": "1960-01-01",
+      "end_date": "2026-10-01",
+      "internal_monthly_gaps": 0,
+      "mean": 35.5416,
+      "std": 33.1597,
+      "min": 1.2,
+      "max": 133.9,
+      "outliers_iqr": {
+        "count": 2,
+        "lower_bound": -57.85,
+        "upper_bound": 127.35
+      }
+    },
+    "freight_proxy": {
+      "processed_file": "E:/Projects/GitHub/ExpoAI/data/processed/freight_proxy_monthly.csv",
+      "observations": 461,
+      "start_date": "1988-06-01",
+      "end_date": "2026-10-01",
+      "internal_monthly_gaps": 0,
+      "mean": 229.1229,
+      "std": 102.3086,
+      "min": 100.0,
+      "max": 573.44,
+      "outliers_iqr": {
+        "count": 5,
+        "lower_bound": -104.85,
+        "upper_bound": 490.75
+      }
+    }
+  }
+}
