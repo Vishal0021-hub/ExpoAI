@@ -1,0 +1,50 @@
+[
+  {
+    "port_code": "INPRT",
+    "port_name": "Paradip Port Authority",
+    "short_name": "Paradip",
+    "state": "Odisha",
+    "coast": "East Coast of India",
+    "latitude": 20.2654,
+    "longitude": 86.6766,
+    "major_bulk_commodities": [
+      "Thermal Coal",
+      "Coking Coal",
+      "Iron Ore"
+    ],
+    "source_url": "https://shipmin.gov.in/",
+    "cargo_handling_context": "Major East Coast deep-water bulk port handling imported coal and iron ore exports; port/handling charges are user-editable assumptions in procurement scenarios."
+  },
+  {
+    "port_code": "INVTZ",
+    "port_name": "Visakhapatnam Port Authority",
+    "short_name": "Visakhapatnam",
+    "state": "Andhra Pradesh",
+    "coast": "East Coast of India",
+    "latitude": 17.6868,
+    "longitude": 83.2185,
+    "major_bulk_commodities": [
+      "Steam Coal",
+      "Coking Coal",
+      "Iron Ore"
+    ],
+    "source_url": "https://shipmin.gov.in/",
+    "cargo_handling_context": "Major East Coast multi-commodity port with mechanized bulk coal and iron ore terminals; port/handling charges are user-editable assumptions in procurement scenarios."
+  },
+  {
+    "port_code": "INMAA",
+    "port_name": "Chennai Port Authority",
+    "short_name": "Chennai",
+    "state": "Tamil Nadu",
+    "coast": "East Coast of India",
+    "latitude": 13.0844,
+    "longitude": 80.2925,
+    "major_bulk_commodities": [
+      "Coal",
+      "Iron Ore",
+      "Dry Bulk"
+    ],
+    "source_url": "https://shipmin.gov.in/",
+    "cargo_handling_context": "Major East Coast gateway port; port/handling charges are user-editable assumptions in procurement scenarios."
+  }
+]

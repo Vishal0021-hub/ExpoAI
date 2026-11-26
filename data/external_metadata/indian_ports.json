@@ -1,0 +1,20 @@
+{
+  "source_name": "Ministry of Ports, Shipping and Waterways (MoPSW), Government of India",
+  "source_url": "https://shipmin.gov.in/",
+  "retrieval_date_utc": "2026-11-26T16:51:37.421547+00:00",
+  "remote_check": {
+    "reachable": true,
+    "status_code": 200
+  },
+  "raw_file": "E:/Projects/GitHub/ExpoAI/data/raw/indian_ports_east_coast.json",
+  "port_count": 3,
+  "ports_included": [
+    "Paradip",
+    "Visakhapatnam",
+    "Chennai"
+  ],
+  "frequency": "reference / static port registry",
+  "units": "coordinates (decimal degrees); no tariff or freight rates assumed",
+  "missing_values": "none in registry fields",
+  "licensing_and_usage": "Official Government of India port directory context. Port charges are not invented and must be supplied as user-editable assumptions in Phase 8."
+}
