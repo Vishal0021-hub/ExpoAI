@@ -2,7 +2,7 @@
   "source_name": "World Bank Commodity Price Data (The Pink Sheet)",
   "landing_url": "https://www.worldbank.org/en/research/commodity-markets",
   "source_url": "https://thedocs.worldbank.org/en/doc/74e8be41ceb20fa0da750cda2f6b9e4e-0050012026/related/CMO-Historical-Data-Monthly.xlsx",
-  "retrieval_date_utc": "2026-11-26T16:51:36.977423+00:00",
+  "retrieval_date_utc": "2026-11-26T16:55:58.925532+00:00",
   "raw_file": "E:/Projects/GitHub/ExpoAI/data/raw/CMO-Historical-Data-Monthly.xlsx",
   "extracted_file": "E:/Projects/GitHub/ExpoAI/data/raw/worldbank_pink_sheet_extracted.csv",
   "sheet_name": "Monthly Prices",

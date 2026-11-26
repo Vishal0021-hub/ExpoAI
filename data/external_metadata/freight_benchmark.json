@@ -1,0 +1,23 @@
+{
+  "benchmark_label": "Freight Index Proxy (US Deep Sea Freight PPI)",
+  "source_type": "fred_public_csv",
+  "series_id": "PCU483111483111",
+  "source_name": "Federal Reserve Economic Data (FRED) \u2014 U.S. Bureau of Labor Statistics",
+  "source_url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=PCU483111483111",
+  "retrieval_date_utc": "2026-11-26T16:55:59.244805+00:00",
+  "raw_file": "E:/Projects/GitHub/ExpoAI/data/raw/freight_proxy_pcu483111483111.csv",
+  "frequency": "monthly",
+  "unit": "Index (Jun 1988 = 100)",
+  "date_coverage": {
+    "start": "1988-06-01",
+    "end": "2026-10-01",
+    "observations": 461
+  },
+  "missing_values": {
+    "non_null_count": 461,
+    "missing_count": 0,
+    "first_valid_date": "1988-06-01",
+    "last_valid_date": "2026-10-01"
+  },
+  "licensing_and_usage": "Public Domain (U.S. Bureau of Labor Statistics via FRED). This is a macro ocean-freight PPI proxy in index points, NOT the Baltic Dry Index and NOT a route-specific USD/tonne shipping rate."
+}

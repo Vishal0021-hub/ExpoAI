@@ -1,7 +1,7 @@
 {
   "source_name": "Federal Reserve Economic Data (FRED)",
   "source_url": "https://fred.stlouisfed.org/docs/api/fred/",
-  "retrieval_date_utc": "2026-11-26T16:51:37.422468+00:00",
+  "retrieval_date_utc": "2026-11-26T16:55:59.572916+00:00",
   "status": "skipped_missing_api_key",
   "message": "FRED_API_KEY is not configured in .env. Skipping FRED API ingestion; World Bank Pink Sheet already provides monthly Brent crude oil.",
   "target_series": {

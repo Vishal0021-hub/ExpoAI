@@ -16,3 +16,8 @@ All architectural, tooling, and data decisions are recorded here chronologically
 - **Date:** 2026-11-26
 - **Decision:** Verify Baltic Dry Index (BDI) public availability and licensing before building any freight ingestion code; if restricted, stop and present legal open/academic proxy candidates to the user for approval. Never convert index points silently into USD/tonne.
 - **Rationale:** Prevents licensing violations and ensures procurement cost math in Phase 8 remains transparent and accurate.
+
+## DEC-004: Freight Benchmark Proxy Selection (`PCU483111483111`)
+- **Date:** 2026-11-26
+- **Decision:** Because official Baltic Exchange BDI historical data is subscription-gated, adopt **FRED `PCU483111483111`** (U.S. BLS Producer Price Index: Deep Sea Freight Transportation, monthly, public domain) as the MVP freight benchmark proxy, labelled everywhere as `"Freight Index Proxy (US Deep Sea Freight PPI)"`.
+- **Configurability:** Implemented `FreightBenchmarkConfig` in `ml/data_ingestion/freight.py` supporting `source_type="fred_public_csv"` and `source_type="local_bdi_csv"` so a licensed BDI CSV can be plugged in later without rewriting the pipeline.

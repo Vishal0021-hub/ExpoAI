@@ -35,6 +35,15 @@ Every ingested dataset records Source Name, Source URL, Retrieval Date, Date Cov
 - **Status:** `skipped_missing_api_key` — `ml/data_ingestion/fred.py` runs gracefully without `FRED_API_KEY` and will ingest automatically once `FRED_API_KEY` is added to `.env`.
 - **Metadata File:** `data/external_metadata/fred_indicators.json`
 
-## 4. Freight Benchmark — **Pending User Selection**
-- **Baltic Dry Index (BDI):** Proprietary/subscription-gated on `https://www.balticexchange.com/` (no free bulk historical download).
-- **Action Required:** User to select an approved open freight proxy candidate before building `ml/data_ingestion/freight.py`.
+## 4. Freight Benchmark — **Ingested (Proxy)**
+- **Display Label:** `Freight Index Proxy (US Deep Sea Freight PPI)`
+- **Source Name:** Federal Reserve Economic Data (FRED) — U.S. Bureau of Labor Statistics
+- **Series ID:** `PCU483111483111` (configurable via `FreightBenchmarkConfig` / env vars; supports swapping in a licensed BDI CSV via `source_type="local_bdi_csv"`)
+- **Source URL:** https://fred.stlouisfed.org/graph/fredgraph.csv?id=PCU483111483111
+- **Retrieval Date:** 2026-11-26 (UTC)
+- **Date Coverage:** `1988-06-01` – `2026-10-01` (461 monthly observations, 0 missing)
+- **Frequency:** Monthly
+- **Units:** `Index (Jun 1988 = 100)`
+- **Raw File (untouched):** `data/raw/freight_proxy_pcu483111483111.csv`
+- **Metadata File:** `data/external_metadata/freight_benchmark.json`
+- **Licensing & Usage:** Public Domain (U.S. Bureau of Labor Statistics via FRED). Strictly labelled as a macro ocean-freight PPI proxy in index points—**never** as BDI or as a route-specific USD/tonne shipping rate.
