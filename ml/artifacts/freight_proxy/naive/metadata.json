@@ -1,0 +1,37 @@
+{
+  "target_key": "freight_proxy",
+  "target_label": "Freight Index Proxy (US Deep Sea Freight PPI)",
+  "unit": "Index (Jun 1988 = 100)",
+  "model_name": "naive",
+  "parameters": {
+    "strategy": "last_observation_carry_forward"
+  },
+  "train_cutoff_date": "2025-10-01",
+  "train_observations": 449,
+  "data_version": "freight_proxy_monthly.csv",
+  "trained_at_utc": "2026-11-26T17:00:31.350875+00:00",
+  "artifact_path": "E:/Projects/GitHub/ExpoAI/ml/artifacts/freight_proxy/naive/model.joblib",
+  "sample_forecasts_1_3_6m": [
+    {
+      "horizon_month": 1,
+      "forecast_date": "2025-11-01",
+      "predicted_value": 420.696,
+      "lower_bound": 406.5278,
+      "upper_bound": 434.8642
+    },
+    {
+      "horizon_month": 3,
+      "forecast_date": "2026-01-01",
+      "predicted_value": 420.696,
+      "lower_bound": 396.156,
+      "upper_bound": 445.236
+    },
+    {
+      "horizon_month": 6,
+      "forecast_date": "2026-04-01",
+      "predicted_value": 420.696,
+      "lower_bound": 385.9911,
+      "upper_bound": 455.4009
+    }
+  ]
+}

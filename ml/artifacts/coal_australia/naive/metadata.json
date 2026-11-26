@@ -1,0 +1,37 @@
+{
+  "target_key": "coal_australia",
+  "target_label": "Coal, Australian",
+  "unit": "$/mt",
+  "model_name": "naive",
+  "parameters": {
+    "strategy": "last_observation_carry_forward"
+  },
+  "train_cutoff_date": "2025-10-01",
+  "train_observations": 670,
+  "data_version": "coal_australia_monthly.csv",
+  "trained_at_utc": "2026-11-26T17:00:35.290842+00:00",
+  "artifact_path": "E:/Projects/GitHub/ExpoAI/ml/artifacts/coal_australia/naive/model.joblib",
+  "sample_forecasts_1_3_6m": [
+    {
+      "horizon_month": 1,
+      "forecast_date": "2025-11-01",
+      "predicted_value": 107.5,
+      "lower_bound": 88.8291,
+      "upper_bound": 126.1709
+    },
+    {
+      "horizon_month": 3,
+      "forecast_date": "2026-01-01",
+      "predicted_value": 107.5,
+      "lower_bound": 75.161,
+      "upper_bound": 139.839
+    },
+    {
+      "horizon_month": 6,
+      "forecast_date": "2026-04-01",
+      "predicted_value": 107.5,
+      "lower_bound": 61.7658,
+      "upper_bound": 153.2342
+    }
+  ]
+}

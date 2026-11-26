@@ -53,10 +53,10 @@ data/raw/*.csv
 data/raw/*.parquet
 data/processed/*.csv
 data/processed/*.parquet
-ml/artifacts/*.joblib
-ml/artifacts/*.pkl
-ml/artifacts/*.bin
-ml/artifacts/*.stan
+ml/artifacts/**/*.joblib
+ml/artifacts/**/*.pkl
+ml/artifacts/**/*.bin
+ml/artifacts/**/*.stan
 
 # Jupyter
 .ipynb_checkpoints/
