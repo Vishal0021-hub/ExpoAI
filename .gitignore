@@ -53,6 +53,8 @@ data/raw/*.csv
 data/raw/*.parquet
 data/processed/*.csv
 data/processed/*.parquet
+data/*.db
+data/*.sqlite*
 ml/artifacts/**/*.joblib
 ml/artifacts/**/*.pkl
 ml/artifacts/**/*.bin
@@ -67,3 +69,8 @@ ml/artifacts/**/*.stan
 .DS_Store
 Thumbs.db
 desktop.ini
+
+# Temporary Office & Build Artifacts
+~$*
+*.tsbuildinfo
+ExpoAI_Software_Requirements_Specification.docx
