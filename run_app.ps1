@@ -13,6 +13,10 @@
       cd frontend; npm test
 #>
 
+param(
+    [switch]$ForceSeed
+)
+
 $ErrorActionPreference = "Stop"
 $Root = Split-Path -Parent $MyInvocation.MyCommand.Path
 Set-Location $Root
@@ -29,8 +33,13 @@ if (-not (Test-Path (Join-Path $Root "frontend\node_modules"))) {
     Pop-Location
 }
 
-Write-Host "[ExpoAI] Seeding local database (idempotent)..." -ForegroundColor Cyan
-& $PythonExe -m backend.app.database.seed
+$DevDb = Join-Path $Root "data\expoai_dev.db"
+if ($ForceSeed -or (-not (Test-Path $DevDb) -and -not $env:DATABASE_URL)) {
+    Write-Host "[ExpoAI] Initializing database (seeding once)..." -ForegroundColor Cyan
+    & $PythonExe -m backend.app.database.seed
+} else {
+    Write-Host "[ExpoAI] Database already initialized & models ready. Skipping re-seed." -ForegroundColor Green
+}
 
 Write-Host "[ExpoAI] Starting FastAPI backend on http://127.0.0.1:8000 ..." -ForegroundColor Green
 $BackendProc = Start-Process -FilePath $PythonExe `

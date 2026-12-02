@@ -27,6 +27,7 @@ services:
   # 2. FastAPI Backend Service
   # ---------------------------------------------------------------------------
   backend:
+    image: expoai-backend:latest
     build:
       context: .
       dockerfile: docker/Dockerfile.backend
@@ -61,6 +62,7 @@ services:
   # 3. React Frontend Service (Nginx)
   # ---------------------------------------------------------------------------
   frontend:
+    image: expoai-frontend:latest
     build:
       context: .
       dockerfile: docker/Dockerfile.frontend
