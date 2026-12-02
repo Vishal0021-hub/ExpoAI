@@ -44,22 +44,22 @@ export const ModelPerformancePage: React.FC = () => {
       {/* Header Bar — Image 2 Clean Modern Style */}
       <div className="flex flex-wrap items-center justify-between gap-4">
         <div>
-          <h1 className="text-3xl font-black tracking-tight text-slate-900">
+          <h1 className="text-3xl sm:text-4xl font-black tracking-tight text-slate-900">
             AI Model Analytics &amp; Tournament
           </h1>
-          <p className="mt-1 text-xs text-slate-500">
+          <p className="mt-1.5 text-sm text-slate-500">
             Rigorous rolling-origin walk-forward validation across 13 origins. Zero future lookahead.
           </p>
         </div>
 
         {/* Target Series Selector */}
-        <div className="flex items-center gap-2">
-          <label className="text-xs font-bold text-slate-600">Forecasting Target:</label>
+        <div className="flex items-center gap-3">
+          <label className="text-sm font-bold text-slate-600">Forecasting Target:</label>
           <select
             aria-label="Target series"
             value={target}
             onChange={(e) => setTarget(e.target.value)}
-            className="rounded-full border border-slate-200 bg-white px-4 py-2 text-xs font-bold text-slate-800 shadow-sm focus:border-sky-500 focus:outline-none"
+            className="rounded-full border border-slate-200 bg-white px-5 py-2.5 text-sm font-bold text-slate-800 shadow-sm focus:border-sky-500 focus:outline-none"
           >
             <option value="freight_proxy">Freight Index Proxy (US Deep Sea Freight PPI)</option>
             <option value="coal_australia">Coal, Australian Spot ($/mt)</option>

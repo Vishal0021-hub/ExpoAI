@@ -50,28 +50,28 @@ export const ForecastingCentrePage: React.FC = () => {
   return (
     <div className="space-y-8">
       {/* Interactive Controls Bar — Clean Light Theme */}
-      <div className="flex flex-wrap items-center justify-between gap-4 rounded-3xl border border-slate-100 bg-white p-6 shadow-sm">
+      <div className="flex flex-wrap items-center justify-between gap-6 rounded-3xl border border-slate-100 bg-white p-7 md:p-8 shadow-sm">
         <div>
-          <div className="flex items-center gap-2 text-sky-600 text-xs font-bold uppercase tracking-wider">
-            <BarChart3 className="h-4 w-4" />
+          <div className="flex items-center gap-2 text-sky-600 text-xs sm:text-sm font-bold uppercase tracking-wider">
+            <BarChart3 className="h-5 w-5" />
             <span>Interactive Time-Series Sandbox</span>
           </div>
-          <h2 className="mt-1 text-2xl font-black tracking-tight text-slate-900">
+          <h2 className="mt-1.5 text-3xl font-black tracking-tight text-slate-900">
             Target &amp; Algorithm Laboratory
           </h2>
-          <p className="mt-1 text-xs text-slate-500">
+          <p className="mt-1.5 text-sm text-slate-500">
             Dynamically query model forecast weights and inspect forward uncertainty intervals.
           </p>
         </div>
 
-        <div className="flex flex-wrap items-center gap-3">
+        <div className="flex flex-wrap items-center gap-4">
           <div className="flex flex-col">
-            <label className="text-[11px] font-bold text-slate-600 uppercase">Target Series</label>
+            <label className="text-xs font-bold text-slate-600 uppercase">Target Series</label>
             <select
               aria-label="Forecast target"
               value={target}
               onChange={(e) => setTarget(e.target.value as "coal_australia" | "freight_proxy")}
-              className="mt-1 rounded-2xl border border-slate-200 bg-slate-50/50 px-3.5 py-2 text-xs font-bold text-slate-800 focus:border-sky-500 focus:outline-none"
+              className="mt-1.5 rounded-2xl border border-slate-200 bg-slate-50/50 px-4 py-2.5 text-sm font-bold text-slate-800 focus:border-sky-500 focus:outline-none"
             >
               <option value="coal_australia">Coal, Australian ($/mt)</option>
               <option value="freight_proxy">Freight Index Proxy (US Deep Sea PPI)</option>
@@ -79,12 +79,12 @@ export const ForecastingCentrePage: React.FC = () => {
           </div>
 
           <div className="flex flex-col">
-            <label className="text-[11px] font-bold text-slate-600 uppercase">Model Selection</label>
+            <label className="text-xs font-bold text-slate-600 uppercase">Model Selection</label>
             <select
               aria-label="Model selection"
               value={modelName}
               onChange={(e) => setModelName(e.target.value)}
-              className="mt-1 rounded-2xl border border-slate-200 bg-slate-50/50 px-3.5 py-2 text-xs font-bold text-slate-800 focus:border-sky-500 focus:outline-none"
+              className="mt-1.5 rounded-2xl border border-slate-200 bg-slate-50/50 px-4 py-2.5 text-sm font-bold text-slate-800 focus:border-sky-500 focus:outline-none"
             >
               <option value="">Default (Tournament Champion)</option>
               <option value="naive">Naive Random Walk (Benchmark)</option>
@@ -95,12 +95,12 @@ export const ForecastingCentrePage: React.FC = () => {
           </div>
 
           <div className="flex flex-col">
-            <label className="text-[11px] font-bold text-slate-600 uppercase">Horizon</label>
+            <label className="text-xs font-bold text-slate-600 uppercase">Horizon</label>
             <select
               aria-label="Forecast horizon"
               value={horizon}
               onChange={(e) => setHorizon(Number(e.target.value))}
-              className="mt-1 rounded-2xl border border-slate-200 bg-slate-50/50 px-3.5 py-2 text-xs font-bold text-slate-800 focus:border-sky-500 focus:outline-none"
+              className="mt-1.5 rounded-2xl border border-slate-200 bg-slate-50/50 px-4 py-2.5 text-sm font-bold text-slate-800 focus:border-sky-500 focus:outline-none"
             >
               <option value={1}>1 Month Ahead</option>
               <option value={3}>3 Months Ahead</option>
@@ -121,40 +121,40 @@ export const ForecastingCentrePage: React.FC = () => {
             unit={forecast.unit}
             history={history}
             forecasts={forecast.forecasts}
-            height={340}
+            height={440}
           />
 
           {/* Forward Horizon Matrix */}
           <div className="overflow-hidden rounded-3xl border border-slate-100 bg-white shadow-sm">
-            <div className="border-b border-slate-100 bg-slate-50/60 px-6 py-4 flex items-center justify-between">
-              <h3 className="text-sm font-bold uppercase tracking-wider text-slate-800">
+            <div className="border-b border-slate-100 bg-slate-50/60 px-7 py-5 flex items-center justify-between">
+              <h3 className="text-base font-bold uppercase tracking-wider text-slate-800">
                 Forward Horizon Forecast Points
               </h3>
-              <span className="text-xs font-mono font-semibold text-sky-700 bg-sky-50 px-3 py-1 rounded-full border border-sky-100">
+              <span className="text-xs sm:text-sm font-mono font-semibold text-sky-700 bg-sky-50 px-4 py-1.5 rounded-full border border-sky-100">
                 Training Cutoff: {forecast.train_cutoff_date}
               </span>
             </div>
             <div className="overflow-x-auto">
-              <table className="min-w-full text-left text-sm">
-                <thead className="bg-slate-50 text-xs font-bold uppercase tracking-wider text-slate-500 border-b border-slate-100">
+              <table className="min-w-full text-left text-base">
+                <thead className="bg-slate-50 text-xs sm:text-sm font-bold uppercase tracking-wider text-slate-500 border-b border-slate-100">
                   <tr>
-                    <th className="px-6 py-3.5">Horizon</th>
-                    <th className="px-6 py-3.5">Forecast Date</th>
-                    <th className="px-6 py-3.5">Predicted Point</th>
-                    <th className="px-6 py-3.5">Lower 95% Bound</th>
-                    <th className="px-6 py-3.5">Upper 95% Bound</th>
+                    <th className="px-7 py-4">Horizon</th>
+                    <th className="px-7 py-4">Forecast Date</th>
+                    <th className="px-7 py-4">Predicted Point</th>
+                    <th className="px-7 py-4">Lower 95% Bound</th>
+                    <th className="px-7 py-4">Upper 95% Bound</th>
                   </tr>
                 </thead>
                 <tbody className="divide-y divide-slate-100 bg-white">
                   {forecast.forecasts.map((pt) => (
                     <tr key={pt.horizon_month} className="hover:bg-slate-50/80 transition">
-                      <td className="px-6 py-3.5 font-bold text-sky-700">+{pt.horizon_month}m</td>
-                      <td className="px-6 py-3.5 text-slate-600 font-mono">{pt.forecast_date}</td>
-                      <td className="px-6 py-3.5 font-black text-slate-900 font-mono text-base">
+                      <td className="px-7 py-4 font-bold text-sky-700">+{pt.horizon_month}m</td>
+                      <td className="px-7 py-4 text-slate-600 font-mono">{pt.forecast_date}</td>
+                      <td className="px-7 py-4 font-black text-slate-900 font-mono text-lg">
                         {pt.predicted_value.toFixed(2)}
                       </td>
-                      <td className="px-6 py-3.5 text-slate-600 font-mono">{pt.lower_bound.toFixed(2)}</td>
-                      <td className="px-6 py-3.5 text-slate-600 font-mono">{pt.upper_bound.toFixed(2)}</td>
+                      <td className="px-7 py-4 text-slate-600 font-mono">{pt.lower_bound.toFixed(2)}</td>
+                      <td className="px-7 py-4 text-slate-600 font-mono">{pt.upper_bound.toFixed(2)}</td>
                     </tr>
                   ))}
                 </tbody>

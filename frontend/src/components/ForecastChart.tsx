@@ -48,13 +48,13 @@ export const ForecastChart: React.FC<{
   }
 
   return (
-    <div className="rounded-3xl border border-slate-200/80 bg-white p-6 shadow-sm">
-      <div className="mb-4 flex flex-wrap items-center justify-between gap-2 border-b border-slate-100 pb-3">
+    <div className="rounded-3xl border border-slate-200/80 bg-white p-7 shadow-sm">
+      <div className="mb-5 flex flex-wrap items-center justify-between gap-2 border-b border-slate-100 pb-4">
         <div>
-          <h3 className="text-base font-bold text-slate-900 tracking-tight">{title}</h3>
-          <p className="text-xs text-slate-500">Historical observations with 95% forward uncertainty envelope</p>
+          <h3 className="text-xl font-bold text-slate-900 tracking-tight">{title}</h3>
+          <p className="text-sm text-slate-500 mt-0.5">Historical observations with 95% forward uncertainty envelope</p>
         </div>
-        <span className="rounded-full bg-sky-50 border border-sky-200 px-3 py-1 text-xs font-bold text-sky-800">
+        <span className="rounded-full bg-sky-50 border border-sky-200 px-4 py-1.5 text-xs sm:text-sm font-bold text-sky-800">
           Unit: {unit}
         </span>
       </div>

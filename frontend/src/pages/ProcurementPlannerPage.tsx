@@ -82,27 +82,27 @@ export const ProcurementPlannerPage: React.FC = () => {
       {/* Parameter Control Card — Clean Light Theme */}
       <form
         onSubmit={handleSubmit}
-        className="rounded-3xl border border-slate-100 bg-white p-6 md:p-8 shadow-sm"
+        className="rounded-3xl border border-slate-100 bg-white p-7 md:p-9 shadow-sm"
       >
-        <div className="flex flex-wrap items-center justify-between gap-2 border-b border-slate-100 pb-4">
+        <div className="flex flex-wrap items-center justify-between gap-3 border-b border-slate-100 pb-5">
           <div>
-            <div className="flex items-center gap-2 text-sky-600 text-xs font-bold uppercase tracking-wider">
-              <Calculator className="h-4 w-4" />
+            <div className="flex items-center gap-2 text-sky-600 text-xs sm:text-sm font-bold uppercase tracking-wider">
+              <Calculator className="h-5 w-5" />
               <span>Deterministic Landed-Cost Engine</span>
             </div>
-            <h2 className="mt-1 text-2xl font-black tracking-tight text-slate-900">
+            <h2 className="mt-1.5 text-3xl font-black tracking-tight text-slate-900">
               Vessel Chartering &amp; Cargo Procurement Planner
             </h2>
-            <p className="mt-1 text-xs text-slate-500">
+            <p className="mt-1.5 text-sm text-slate-500">
               Analyze total delivered cost into East Coast India across 0m (Spot), 1m, and 3m forward scenarios.
             </p>
           </div>
-          <span className="rounded-full bg-sky-50 text-sky-700 text-xs font-bold px-3 py-1">
+          <span className="rounded-full bg-sky-50 text-sky-700 text-xs sm:text-sm font-bold px-4 py-1.5">
             {vesselType} Active
           </span>
         </div>
 
-        <div className="mt-6 grid gap-5 sm:grid-cols-2 lg:grid-cols-4">
+        <div className="mt-6 grid gap-6 sm:grid-cols-2 lg:grid-cols-4">
           {/* Company Name */}
           <div>
             <label className="block text-xs font-bold uppercase tracking-wider text-slate-600">
@@ -111,7 +111,7 @@ export const ProcurementPlannerPage: React.FC = () => {
             <select
               value={companyName}
               onChange={(e) => setCompanyName(e.target.value)}
-              className="mt-1.5 w-full rounded-2xl border border-slate-200 bg-slate-50/50 px-3.5 py-2.5 text-xs font-bold text-slate-800 focus:border-sky-500 focus:outline-none"
+              className="mt-1.5 w-full rounded-2xl border border-slate-200 bg-slate-50/50 px-4 py-3 text-sm font-bold text-slate-800 focus:border-sky-500 focus:outline-none"
             >
               <option value="Tata Steel Kalinganagar">Tata Steel Kalinganagar</option>
               <option value="SAIL Rourkela">SAIL Rourkela Steel Plant</option>
@@ -130,7 +130,7 @@ export const ProcurementPlannerPage: React.FC = () => {
               aria-label="Procurement commodity"
               value={commodity}
               onChange={(e) => setCommodity(e.target.value)}
-              className="mt-1.5 w-full rounded-2xl border border-slate-200 bg-slate-50/50 px-3.5 py-2.5 text-xs font-bold text-slate-800 focus:border-sky-500 focus:outline-none"
+              className="mt-1.5 w-full rounded-2xl border border-slate-200 bg-slate-50/50 px-4 py-3 text-sm font-bold text-slate-800 focus:border-sky-500 focus:outline-none"
             >
               <option value="coal_australia">Australian Coal (FOB Newcastle)</option>
               <option value="coal_south_africa">South African Coal (FOB Richards Bay)</option>
@@ -152,7 +152,7 @@ export const ProcurementPlannerPage: React.FC = () => {
                 if (e.target.value === "INVTZ") setPortHandling(5.2);
                 if (e.target.value === "INMAA") setPortHandling(4.8);
               }}
-              className="mt-1.5 w-full rounded-2xl border border-slate-200 bg-slate-50/50 px-3.5 py-2.5 text-xs font-bold text-slate-800 focus:border-sky-500 focus:outline-none"
+              className="mt-1.5 w-full rounded-2xl border border-slate-200 bg-slate-50/50 px-4 py-3 text-sm font-bold text-slate-800 focus:border-sky-500 focus:outline-none"
             >
               <option value="INPRT">Paradip Port (INPRT · Odisha)</option>
               <option value="INVTZ">Visakhapatnam Port (INVTZ · Andhra Pradesh)</option>
@@ -177,7 +177,7 @@ export const ProcurementPlannerPage: React.FC = () => {
                 else if (qty >= 70000) setVesselType("Panamax (75,000 DWT)");
                 else setVesselType("Supramax (55,000 DWT)");
               }}
-              className="mt-1.5 w-full rounded-2xl border border-slate-200 bg-slate-50/50 px-3.5 py-2.5 text-xs font-bold text-slate-800 focus:border-sky-500 focus:outline-none"
+              className="mt-1.5 w-full rounded-2xl border border-slate-200 bg-slate-50/50 px-4 py-3 text-sm font-bold text-slate-800 focus:border-sky-500 focus:outline-none"
             />
           </div>
 
@@ -191,7 +191,7 @@ export const ProcurementPlannerPage: React.FC = () => {
               step={0.1}
               value={freightRate}
               onChange={(e) => setFreightRate(Number(e.target.value))}
-              className="mt-1.5 w-full rounded-2xl border border-slate-200 bg-slate-50/50 px-3.5 py-2.5 text-xs font-bold text-slate-800 focus:border-sky-500 focus:outline-none"
+              className="mt-1.5 w-full rounded-2xl border border-slate-200 bg-slate-50/50 px-4 py-3 text-sm font-bold text-slate-800 focus:border-sky-500 focus:outline-none"
             />
           </div>
 
@@ -205,7 +205,7 @@ export const ProcurementPlannerPage: React.FC = () => {
               step={0.1}
               value={portHandling}
               onChange={(e) => setPortHandling(Number(e.target.value))}
-              className="mt-1.5 w-full rounded-2xl border border-slate-200 bg-slate-50/50 px-3.5 py-2.5 text-xs font-bold text-slate-800 focus:border-sky-500 focus:outline-none"
+              className="mt-1.5 w-full rounded-2xl border border-slate-200 bg-slate-50/50 px-4 py-3 text-sm font-bold text-slate-800 focus:border-sky-500 focus:outline-none"
             />
           </div>
 

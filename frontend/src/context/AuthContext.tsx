@@ -13,6 +13,7 @@ interface AuthContextType {
   user: UserProfile | null;
   token: string | null;
   login: (email: string, pass: string) => Promise<void>;
+  register: (email: string, pass: string, fullName: string, role?: string, organization?: string) => Promise<void>;
   logout: () => void;
   loginAsDemo: (type: "lead" | "exec") => Promise<void>;
 }
@@ -47,6 +48,19 @@ export const AuthProvider: React.FC<{ children: React.ReactNode }> = ({ children
     localStorage.setItem("expoai_token", res.access_token);
   };
 
+  const register = async (
+    email: string,
+    pass: string,
+    fullName: string,
+    role?: string,
+    organization?: string
+  ) => {
+    const res = await expoApi.register(email, pass, fullName, role, organization);
+    setUser(res.user);
+    setToken(res.access_token);
+    localStorage.setItem("expoai_token", res.access_token);
+  };
+
   const loginAsDemo = async (type: "lead" | "exec") => {
     const email = type === "lead" ? "lead.analyst@expoai.in" : "procurement.exec@expoai.in";
     await login(email, "expoai123!");
@@ -60,7 +74,7 @@ export const AuthProvider: React.FC<{ children: React.ReactNode }> = ({ children
   };
 
   return (
-    <AuthContext.Provider value={{ user, token, login, logout, loginAsDemo }}>
+    <AuthContext.Provider value={{ user, token, login, register, logout, loginAsDemo }}>
       {children}
     </AuthContext.Provider>
   );

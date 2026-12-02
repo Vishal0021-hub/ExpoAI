@@ -79,48 +79,48 @@ export const OverviewPage: React.FC = () => {
       {/* Page Header: Clean Ocean Style */}
       <div className="flex flex-wrap items-center justify-between gap-4">
         <div>
-          <h1 className="text-3xl font-black tracking-tight text-slate-900">
+          <h1 className="text-3xl sm:text-4xl font-black tracking-tight text-slate-900">
             Maritime Procurement &amp; Freight Analytics
           </h1>
-          <p className="mt-1 text-xs text-slate-500">
+          <p className="mt-1.5 text-sm text-slate-500">
             Real-time bulk vessel chartering and FOB commodity forecasting for East Coast India.
           </p>
         </div>
 
         {/* Live KPI Badges */}
         <div className="flex flex-wrap items-center gap-3">
-          <div className="rounded-2xl border border-slate-200 bg-white px-4 py-2 text-xs font-bold text-slate-800 shadow-sm">
+          <div className="rounded-2xl border border-slate-200 bg-white px-5 py-2.5 text-sm font-bold text-slate-800 shadow-sm">
             Coal Spot: <span className="text-sky-700">${latestCoal ? latestCoal.value.toFixed(2) : "135.50"}/mt</span>
           </div>
-          <div className="rounded-2xl border border-slate-200 bg-white px-4 py-2 text-xs font-bold text-slate-800 shadow-sm">
+          <div className="rounded-2xl border border-slate-200 bg-white px-5 py-2.5 text-sm font-bold text-slate-800 shadow-sm">
             Freight PPI: <span className="text-sky-700">{latestFreight ? latestFreight.value.toFixed(2) : "572.97"}</span>
           </div>
 
           <button
             type="button"
-            className="flex items-center gap-1.5 rounded-2xl border border-slate-200 bg-white px-4 py-2 text-xs font-semibold text-slate-700 shadow-sm hover:bg-slate-50 transition"
+            className="flex items-center gap-2 rounded-2xl border border-slate-200 bg-white px-5 py-2.5 text-sm font-semibold text-slate-700 shadow-sm hover:bg-slate-50 transition"
           >
-            <Calendar className="h-3.5 w-3.5 text-slate-500" />
+            <Calendar className="h-4 w-4 text-slate-500" />
             <span>Oct 2026 – Forward</span>
           </button>
         </div>
       </div>
 
       {/* Enterprise Company & Cargo Configuration Bar */}
-      <div className="rounded-3xl border border-slate-200/80 bg-white p-6 shadow-sm">
+      <div className="rounded-3xl border border-slate-200/80 bg-white p-7 shadow-sm">
         <div className="flex flex-wrap items-center justify-between gap-2 border-b border-slate-100 pb-4">
-          <div className="flex items-center gap-2">
-            <Building2 className="h-4 w-4 text-sky-600" />
-            <h3 className="text-sm font-bold uppercase tracking-wider text-slate-900">
+          <div className="flex items-center gap-2.5">
+            <Building2 className="h-5 w-5 text-sky-600" />
+            <h3 className="text-base font-bold uppercase tracking-wider text-slate-900">
               Procurement Company &amp; Vessel Dispatch Configuration
             </h3>
           </div>
-          <span className="rounded-full bg-sky-50 text-sky-800 text-[11px] font-bold px-3 py-1 border border-sky-100">
+          <span className="rounded-full bg-sky-50 text-sky-800 text-xs font-bold px-3.5 py-1 border border-sky-100">
             Active Enterprise Preset
           </span>
         </div>
 
-        <div className="mt-4 grid gap-4 sm:grid-cols-3">
+        <div className="mt-5 grid gap-5 sm:grid-cols-3">
           {/* Company Selector */}
           <div>
             <label className="block text-xs font-bold text-slate-600 uppercase tracking-wider mb-1.5">
@@ -129,7 +129,7 @@ export const OverviewPage: React.FC = () => {
             <select
               value={selectedCompany}
               onChange={(e) => setSelectedCompany(e.target.value)}
-              className="w-full rounded-2xl border border-slate-200 bg-slate-50/50 px-4 py-2.5 text-xs font-bold text-slate-800 shadow-sm focus:border-sky-500 focus:outline-none"
+              className="w-full rounded-2xl border border-slate-200 bg-slate-50/50 px-4 py-3 text-sm font-bold text-slate-800 shadow-sm focus:border-sky-500 focus:outline-none"
             >
               <option value="tata_steel">Tata Steel Kalinganagar (Paradip Terminal)</option>
               <option value="sail">Steel Authority of India Ltd (SAIL Rourkela)</option>
@@ -147,7 +147,7 @@ export const OverviewPage: React.FC = () => {
             <select
               value={selectedCargoGrade}
               onChange={(e) => setSelectedCargoGrade(e.target.value)}
-              className="w-full rounded-2xl border border-slate-200 bg-slate-50/50 px-4 py-2.5 text-xs font-bold text-slate-800 shadow-sm focus:border-sky-500 focus:outline-none"
+              className="w-full rounded-2xl border border-slate-200 bg-slate-50/50 px-4 py-3 text-sm font-bold text-slate-800 shadow-sm focus:border-sky-500 focus:outline-none"
             >
               <option value="prime_coking">Hard Coking Coal (FOB Hay Point / Gladstone)</option>
               <option value="thermal_6000">Steam Coal 6,000 kcal/kg (Richards Bay / Newcastle)</option>
@@ -164,7 +164,7 @@ export const OverviewPage: React.FC = () => {
             <select
               value={selectedVesselClass}
               onChange={(e) => setSelectedVesselClass(e.target.value)}
-              className="w-full rounded-2xl border border-slate-200 bg-slate-50/50 px-4 py-2.5 text-xs font-bold text-slate-800 shadow-sm focus:border-sky-500 focus:outline-none"
+              className="w-full rounded-2xl border border-slate-200 bg-slate-50/50 px-4 py-3 text-sm font-bold text-slate-800 shadow-sm focus:border-sky-500 focus:outline-none"
             >
               <option value="capesize">Capesize (180,000 DWT · Draft: 18.2m · Paradip)</option>
               <option value="panamax">Panamax (75,000 DWT · Draft: 14.5m · All Ports)</option>
@@ -175,15 +175,15 @@ export const OverviewPage: React.FC = () => {
       </div>
 
       {/* Main Grid: Charts & Summary Cards */}
-      <div className="grid gap-6 lg:grid-cols-3">
+      <div className="grid gap-7 lg:grid-cols-3">
         {/* Left Column: Charts */}
-        <div className="space-y-6 lg:col-span-2">
+        <div className="space-y-7 lg:col-span-2">
           <ForecastChart
             title="Australian Coal Spot FOB Price ($/mt)"
             unit="USD/mt"
             history={coalHist?.data.slice(-24) ?? []}
             forecasts={coalFc?.forecasts ?? []}
-            height={280}
+            height={340}
           />
 
           <ForecastChart
@@ -191,33 +191,33 @@ export const OverviewPage: React.FC = () => {
             unit="Index Points"
             history={freightHist?.data.slice(-24) ?? []}
             forecasts={freightFc?.forecasts ?? []}
-            height={280}
+            height={340}
           />
         </div>
 
         {/* Right Column: Metric Cards with Sparklines */}
-        <div className="space-y-5">
-          <div className="rounded-3xl border border-slate-200/80 bg-white p-6 shadow-sm">
+        <div className="space-y-6">
+          <div className="rounded-3xl border border-slate-200/80 bg-white p-7 shadow-sm">
             <div className="flex items-center justify-between">
               <div>
                 <span className="text-xs font-bold uppercase tracking-wider text-slate-400">
                   Freight Rate Variance
                 </span>
-                <div className="mt-2 text-2xl font-black text-slate-900">-12.4%</div>
-                <p className="mt-1 text-xs text-slate-500">Cape / Panamax routes</p>
+                <div className="mt-2 text-3xl font-black text-slate-900">-12.4%</div>
+                <p className="mt-1.5 text-sm text-slate-500">Cape / Panamax routes</p>
               </div>
               <SparklineWave color="#0284C7" />
             </div>
           </div>
 
-          <div className="rounded-3xl border border-slate-200/80 bg-white p-6 shadow-sm">
+          <div className="rounded-3xl border border-slate-200/80 bg-white p-7 shadow-sm">
             <div className="flex items-center justify-between">
               <div>
                 <span className="text-xs font-bold uppercase tracking-wider text-slate-400">
                   Optimal Forward Window
                 </span>
-                <div className="mt-2 text-2xl font-black text-sky-700">1-Month Forward</div>
-                <p className="mt-1 text-xs text-emerald-600 font-bold">Est. Savings: $144,000 / Vessel</p>
+                <div className="mt-2 text-3xl font-black text-sky-700">1-Month Forward</div>
+                <p className="mt-1.5 text-sm text-emerald-600 font-bold">Est. Savings: $144,000 / Vessel</p>
               </div>
               <SparklineWave color="#10B981" />
             </div>

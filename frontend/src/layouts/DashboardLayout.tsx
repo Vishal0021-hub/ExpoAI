@@ -48,37 +48,37 @@ export const DashboardLayout: React.FC = () => {
     <div className="min-h-screen bg-[#F0F4F8] text-slate-800 font-sans antialiased">
       {/* Top Maritime Navigation Bar — Ocean Blue & Ship Charcoal Styling */}
       <header className="sticky top-0 z-40 bg-[#0B192C] text-white shadow-lg border-b border-sky-900/40">
-        <div className="mx-auto flex max-w-7xl items-center justify-between px-6 py-4">
+        <div className="mx-auto flex w-full max-w-[1920px] items-center justify-between px-4 sm:px-8 xl:px-12 2xl:px-16 py-4">
           {/* Brand Logo & Title */}
-          <div className="flex items-center gap-3.5">
-            <div className="flex h-11 w-11 items-center justify-center rounded-2xl bg-gradient-to-tr from-sky-500 to-blue-600 shadow-md shadow-sky-500/30 text-white">
-              <Compass className="h-6 w-6 animate-spin-slow" />
+          <div className="flex items-center gap-4">
+            <div className="flex h-12 w-12 items-center justify-center rounded-2xl bg-gradient-to-tr from-sky-500 to-blue-600 shadow-md shadow-sky-500/30 text-white">
+              <Compass className="h-7 w-7 animate-spin-slow" />
             </div>
             <div>
-              <div className="flex items-center gap-2">
-                <span className="text-2xl font-black tracking-tight text-white">
+              <div className="flex items-center gap-2.5">
+                <span className="text-2xl sm:text-3xl font-black tracking-tight text-white">
                   ExpoAI
                 </span>
-                <span className="rounded-md bg-sky-500/20 border border-sky-400/30 px-2 py-0.5 text-[10px] font-bold tracking-wider uppercase text-sky-300">
+                <span className="rounded-md bg-sky-500/20 border border-sky-400/30 px-2.5 py-0.5 text-[11px] font-bold tracking-wider uppercase text-sky-300">
                   MARITIME
                 </span>
               </div>
-              <p className="text-xs font-medium text-slate-300 hidden md:block">
+              <p className="text-xs sm:text-sm font-medium text-slate-300 hidden md:block">
                 East Coast India Bulk Procurement &amp; Freight Optimization
               </p>
             </div>
           </div>
 
           {/* Right Section: Port Status, Notifications & Profile Avatar */}
-          <div className="flex items-center gap-4">
-            <div className="hidden lg:flex items-center gap-2 rounded-xl border border-sky-700/50 bg-[#1E3E62]/60 px-3.5 py-1.5 text-xs text-sky-200">
-              <span className="h-2 w-2 rounded-full bg-emerald-400 animate-pulse" />
+          <div className="flex items-center gap-4 sm:gap-5">
+            <div className="hidden lg:flex items-center gap-2.5 rounded-xl border border-sky-700/50 bg-[#1E3E62]/60 px-4 py-2 text-xs sm:text-sm text-sky-200">
+              <span className="h-2.5 w-2.5 rounded-full bg-emerald-400 animate-pulse" />
               <span>Target Ports: <strong>Paradip · Vizag · Chennai</strong></span>
             </div>
 
             <button
               type="button"
-              className="p-2 text-slate-300 hover:text-white hover:bg-slate-800 rounded-xl transition"
+              className="p-2.5 text-slate-300 hover:text-white hover:bg-slate-800 rounded-xl transition"
               title="Notifications"
             >
               <div className="relative">
@@ -93,28 +93,28 @@ export const DashboardLayout: React.FC = () => {
                 <button
                   type="button"
                   onClick={() => setProfileOpen(!profileOpen)}
-                  className="flex items-center gap-2.5 rounded-full border border-sky-600/40 bg-[#1E3E62] p-1.5 pr-3.5 hover:bg-sky-900 transition shadow-sm group"
+                  className="flex items-center gap-3 rounded-full border border-sky-600/40 bg-[#1E3E62] p-1.5 pr-4 hover:bg-sky-900 transition shadow-sm group"
                 >
-                  <div className="flex h-9 w-9 items-center justify-center rounded-full bg-gradient-to-tr from-sky-400 to-blue-600 text-sm font-black text-white shadow-inner">
+                  <div className="flex h-10 w-10 items-center justify-center rounded-full bg-gradient-to-tr from-sky-400 to-blue-600 text-base font-black text-white shadow-inner">
                     {user.full_name.charAt(0)}
                   </div>
                   <div className="text-left hidden sm:block">
-                    <p className="text-xs font-bold text-white group-hover:text-sky-200 leading-tight">
+                    <p className="text-sm font-bold text-white group-hover:text-sky-200 leading-tight">
                       {user.full_name.split(" ")[0]}
                     </p>
-                    <p className="text-[10px] text-sky-300 font-semibold leading-tight">
+                    <p className="text-[11px] text-sky-300 font-semibold leading-tight">
                       {user.role}
                     </p>
                   </div>
-                  <ChevronDown className="h-3.5 w-3.5 text-slate-300 group-hover:text-white transition" />
+                  <ChevronDown className="h-4 w-4 text-slate-300 group-hover:text-white transition" />
                 </button>
               ) : (
                 <button
                   type="button"
                   onClick={() => setLoginModalOpen(true)}
-                  className="rounded-xl bg-sky-600 px-4 py-2 text-xs font-bold text-white shadow-md shadow-sky-600/30 hover:bg-sky-500 transition"
+                  className="rounded-xl bg-sky-600 px-5 py-2.5 text-sm font-bold text-white shadow-md shadow-sky-600/30 hover:bg-sky-500 transition"
                 >
-                  Sign In
+                  Sign In / Sign Up
                 </button>
               )}
 
@@ -176,15 +176,15 @@ export const DashboardLayout: React.FC = () => {
         </div>
 
         {/* Navigation Tabs Bar — Spacious, Ocean Blue Accents */}
-        <div className="bg-[#1E3E62] px-6 py-2 border-t border-sky-800/40">
-          <div className="mx-auto flex max-w-7xl items-center gap-2 overflow-x-auto">
+        <div className="bg-[#1E3E62] px-4 sm:px-8 xl:px-12 2xl:px-16 py-2.5 border-t border-sky-800/40">
+          <div className="mx-auto flex w-full max-w-[1920px] items-center gap-2 sm:gap-3 overflow-x-auto">
             {NAV_ITEMS.map((item) => (
               <NavLink
                 key={item.to}
                 to={item.to}
                 end={item.to === "/"}
                 className={({ isActive }) =>
-                  `flex items-center gap-2 rounded-xl px-4 py-2 text-xs font-bold transition-all duration-150 whitespace-nowrap ${
+                  `flex items-center gap-2.5 rounded-xl px-4 sm:px-5 py-2.5 text-xs sm:text-sm font-bold transition-all duration-150 whitespace-nowrap ${
                     isActive
                       ? "bg-sky-500 text-white shadow-md shadow-sky-500/25"
                       : "text-slate-300 hover:text-white hover:bg-sky-800/50"
@@ -199,8 +199,8 @@ export const DashboardLayout: React.FC = () => {
         </div>
       </header>
 
-      {/* Main Content View with generous margin & padding */}
-      <main className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8 py-8">
+      {/* Main Content View with full-screen width & generous padding */}
+      <main className="mx-auto w-full max-w-[1920px] px-4 sm:px-8 xl:px-12 2xl:px-16 py-8 sm:py-10">
         <Outlet />
       </main>
 
